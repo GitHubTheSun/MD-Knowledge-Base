@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# 应用数据（源码运行时生成）
+data/
+
+# IDE
+.idea/
+.vscode/

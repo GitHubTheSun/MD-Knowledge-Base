@@ -1,0 +1,7 @@
+# MD-Knowledge Base 运行与打包依赖
+PySide6>=6.6.0
+Markdown>=3.5
+Pygments>=2.17
+
+# 仅打包 EXE 时需要
+pyinstaller>=6.0
